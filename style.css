@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to right, #232526, #414345);
+}
+
+.app {
+  margin: 100px auto 0;
+  width: 70%;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  max-width: 600px;
+}
+
+.btn {
+  cursor: pointer;
+  background-color: #fff;
+  color: #222;
+  width: 100%;
+  border: 1px solid #222;
+  font-weight: 600;
+  margin: 10px 0;
+  padding: 10px;
+  text-align: left;
+  border-radius: 4px;
+  transition: all 0.5s;
+}
+
+.app h1 {
+  font-size: 25px;
+  color: #001e4d;
+  font-weight: 600;
+  border-bottom: 1px solid #333;
+  padding-bottom: 30px;
+}
+
+.btn:hover:not([disabled]) {
+  color: #fff;
+  background-color: #222;
+}
+
+.btn:disabled {
+  cursor: no-drop;
+}
+
+.quiz {
+  padding: 20px 0;
+}
+
+.quiz h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #001e4d;
+}
+
+#nxt-btn {
+  background-color: #001e4d;
+  color: #fff;
+  cursor: pointer;
+  font-size: 500;
+  width: 150px;
+  border: 0;
+  padding: 7px;
+  margin: 20px auto 0;
+  display: none;
+  border-radius: 5px;
+}
+
+.correct {
+  background-color: greenyellow;
+}
+
+.incorrect {
+  background-color: #e30606;
+}
